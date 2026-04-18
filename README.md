@@ -3,7 +3,6 @@
 **Subject:** Development of Machine Learning Applications  
 **Author:** Daniel Vega Rosado  
 **University:** UEMC — Computer Engineering (3rd year)  
-**Professor:** Carmelo González
 
 ## Description
 
